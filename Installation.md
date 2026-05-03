@@ -35,14 +35,3 @@ docker compose up -d
 Codexa will be available at **http://localhost:3000**.
 
 > Register the first account after startup — there is no default admin password.
-
-## Optional manual running from sources
-
-```bash
-git clone https://github.com/thehijacker/codexa.git
-cd codexa
-cp .env.example .env
-# Edit .env and set JWT_SECRET
-npm install
-npm start
-```
