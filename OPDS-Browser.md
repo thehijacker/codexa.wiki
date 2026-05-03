@@ -6,6 +6,7 @@ Codexa includes a built-in OPDS browser, letting you browse and download books d
 
 Any OPDS-compatible server works, including:
 
+- Grimmory
 - Calibre-Web
 - Komga
 - Kavita
@@ -17,7 +18,8 @@ Any OPDS-compatible server works, including:
 
 1. Go to **Settings → OPDS Servers** in Codexa
 2. Add your OPDS catalogue URL
-3. Browse it from the **OPDS Browser** in the sidebar
+3. Add optional user credentials
+4. Browse it from the **OPDS Browser** in the sidebar
 
 ## OPDS Shelf Sync
 
