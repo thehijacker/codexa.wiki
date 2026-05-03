@@ -20,6 +20,21 @@ data/
 ├── my-dictionary.idx
 └── my-dictionary.dict
 ```
+If you use more than one dictionary you can organize them is subfolder:
+
+```bash
+data/
+└── dictionaries/en-en
+├── en-en.ifo
+├── en-en.idx
+└── en-en.dict
+└── dictionaries/en-sl
+├── en-sl.ifo
+├── en-sl.idx
+└── en-sl.dict
+```
+
+
 ## Enabling Dictionaries in the Reader
 
 1. Open any book in the reader
